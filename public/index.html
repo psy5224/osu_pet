@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>몽글이 작업실</title><meta name="description" content="우리 강아지의 특징을 살린 동화책 일러스트 만들기"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><a class="brand" href="#">몽글이 <span>작업실</span></a><div class="badge">✦ AI 반려견 그림책</div></header>
+<main>
+ <section class="hero"><div class="eyebrow">사진 속 그 아이, 동화 속 주인공으로</div><h1>우리 강아지를<br><em>한 장의 이야기</em>로.</h1><p>서로 다른 사진을 함께 살펴보고, 털빛과 표정, 귀 모양까지<br>우리 아이만의 특징을 담아 그려드려요.</p><div class="chips"><span>✦ 특징을 섬세하게</span><span>✦ 따뜻한 동화 화풍</span><span>✦ 고화질 PNG</span></div></section>
+ <section class="studio">
+  <div class="panel input-panel">
+   <div class="step"><b>1</b><div><h2>사진을 골라주세요</h2><p>얼굴과 전신이 잘 보이는 사진 2~6장이 좋아요.</p></div></div>
+   <label class="dropzone" id="dropzone"><input id="files" type="file" accept="image/png,image/jpeg,image/webp" multiple><div class="paw">♧</div><strong>사진을 끌어놓거나 눌러서 선택</strong><small>JPG, PNG, WEBP · 사진당 최대 8MB</small></label>
+   <div id="previews" class="previews"></div><div id="photoHint" class="photo-hint">사진이 2장 더 필요해요</div><div class="divider"></div>
+   <div class="step"><b>2</b><div><h2>이야기를 들려주세요</h2><p>작은 힌트가 그림을 더 특별하게 만들어요.</p></div></div>
+   <div class="fields"><label>강아지 이름<input id="name" maxlength="20" placeholder="예: 보리"></label><label>성격 한마디<input id="personality" maxlength="80" placeholder="예: 호기심 많고 씩씩해요"></label><label class="wide">어떤 장면이 좋을까요?<select id="scene"><option>꽃이 피어난 숲길을 신나게 달리는 모습</option><option>별빛 아래 작은 언덕에 앉아 있는 모습</option><option>포근한 방에서 책을 읽는 듯한 모습</option><option>노을 진 바닷가를 산책하는 모습</option></select></label></div>
+   <div class="ratio"><button data-ratio="square" class="active">□ 정사각형</button><button data-ratio="portrait">▯ 세로형</button><button data-ratio="landscape">▭ 가로형</button></div>
+   <button class="make" id="make" disabled>동화 속 모습 만나기 <i>→</i></button><p class="privacy">🔒 사진은 그림 생성에만 사용되며 서버에 저장하지 않아요.</p>
+  </div>
+  <aside class="panel result-panel" id="resultPanel">
+   <div class="result-placeholder"><div class="spark">✦</div><div class="sample"><img src="/style-reference.png" alt="동화풍 강아지 스타일 예시"><span>STYLE PREVIEW</span></div><h2>어떤 모습으로 찾아올까요?</h2><p>사진을 올리고 이야기를 들려주면<br>이곳에서 동화 속 친구를 만날 수 있어요.</p></div>
+   <div class="loading" hidden><div class="loader"><span></span><span></span><span></span></div><h2>우리 아이를 그리고 있어요</h2><p id="loadingText">사진 속 특징을 살펴보는 중...</p></div>
+   <div class="completed" hidden><img id="result" alt="완성된 동화풍 강아지 그림"><div class="result-actions"><button id="retry">↻ 다시 만들기</button><a id="download" download="monggeul-dog.png">↓ 이미지 저장</a></div></div>
+  </aside>
+ </section>
+</main>
+<footer>Made with care for every little companion · 몽글이 작업실</footer><div class="toast" id="toast"></div><script src="/app.js"></script>
+</body></html>
